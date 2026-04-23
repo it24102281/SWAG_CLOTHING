@@ -1,0 +1,211 @@
+[
+  {
+    "orderId": "ORD-000001",
+    "customerName": "John Doe",
+    "customerEmail": "john@example.com",
+    "customerPhone": "+14155550101",
+    "shippingAddress": "123 Main St, San Francisco, CA 94103",
+    "items": [
+      {
+        "productId": "66f000000000000000000001",
+        "productName": "Classic Black T-Shirt",
+        "image": "https://via.placeholder.com/300?text=Black+T-Shirt",
+        "quantity": 2,
+        "size": "M",
+        "color": "Black",
+        "price": 1990
+      }
+    ],
+    "totalAmount": 3980,
+    "paymentMethod": "COD",
+    "paymentStatus": "COD",
+    "orderStatus": "Pending",
+    "expectedDeliveryDate": "2026-04-08T00:00:00.000Z",
+    "deliveredDate": null,
+    "isDelayed": false,
+    "delayDays": 0,
+    "priorityTags": ["High Value", "COD"],
+    "orderHealthScore": "Healthy",
+    "statusHistory": [
+      {
+        "oldStatus": "None",
+        "newStatus": "Pending",
+        "changedBy": "seed",
+        "changedAt": "2026-04-02T00:00:00.000Z"
+      }
+    ],
+    "adminNotes": [
+      {
+        "note": "Customer requested evening delivery.",
+        "addedBy": "admin",
+        "addedAt": "2026-04-02T00:00:00.000Z"
+      }
+    ],
+    "customerSummary": {
+      "totalOrders": 1,
+      "totalSpent": 3980
+    },
+    "invoiceNumber": "INV-20260402-0001",
+    "createdAt": "2026-04-02T00:00:00.000Z",
+    "updatedAt": "2026-04-02T00:00:00.000Z"
+  },
+  {
+    "orderId": "ORD-000002",
+    "customerName": "Jane Smith",
+    "customerEmail": "jane@example.com",
+    "customerPhone": "+14155550102",
+    "shippingAddress": "45 Market St, New York, NY 10001",
+    "items": [
+      {
+        "productId": "66f000000000000000000002",
+        "productName": "Navy Blue Hoodie",
+        "image": "https://via.placeholder.com/300?text=Navy+Hoodie",
+        "quantity": 1,
+        "size": "L",
+        "color": "Blue",
+        "price": 3890
+      },
+      {
+        "productId": "66f000000000000000000004",
+        "productName": "Denim Jeans",
+        "image": "https://via.placeholder.com/300?text=Denim+Jeans",
+        "quantity": 1,
+        "size": "32",
+        "color": "Indigo",
+        "price": 4990
+      }
+    ],
+    "totalAmount": 8880,
+    "paymentMethod": "Online",
+    "paymentStatus": "Paid",
+    "orderStatus": "Processing",
+    "expectedDeliveryDate": "2026-04-06T00:00:00.000Z",
+    "deliveredDate": null,
+    "isDelayed": false,
+    "delayDays": 0,
+    "priorityTags": ["High Value"],
+    "orderHealthScore": "Healthy",
+    "statusHistory": [
+      {
+        "oldStatus": "None",
+        "newStatus": "Processing",
+        "changedBy": "seed",
+        "changedAt": "2026-04-01T00:00:00.000Z"
+      }
+    ],
+    "adminNotes": [
+      {
+        "note": "Priority packing required.",
+        "addedBy": "admin",
+        "addedAt": "2026-04-01T00:00:00.000Z"
+      }
+    ],
+    "customerSummary": {
+      "totalOrders": 2,
+      "totalSpent": 12260
+    },
+    "invoiceNumber": "INV-20260401-0002",
+    "createdAt": "2026-04-01T00:00:00.000Z",
+    "updatedAt": "2026-04-01T00:00:00.000Z"
+  },
+  {
+    "orderId": "ORD-000003",
+    "customerName": "Mike Johnson",
+    "customerEmail": "mike@example.com",
+    "customerPhone": "+14155550103",
+    "shippingAddress": "88 Broadway Ave, Austin, TX 78701",
+    "items": [
+      {
+        "productId": "66f000000000000000000003",
+        "productName": "White Running Shoes",
+        "image": "https://via.placeholder.com/300?text=Running+Shoes",
+        "quantity": 1,
+        "size": "10",
+        "color": "White",
+        "price": 6990
+      }
+    ],
+    "totalAmount": 6990,
+    "paymentMethod": "Card",
+    "paymentStatus": "Failed",
+    "orderStatus": "Confirmed",
+    "expectedDeliveryDate": "2026-04-09T00:00:00.000Z",
+    "deliveredDate": null,
+    "isDelayed": false,
+    "delayDays": 0,
+    "priorityTags": ["High Value"],
+    "orderHealthScore": "Critical",
+    "statusHistory": [
+      {
+        "oldStatus": "None",
+        "newStatus": "Confirmed",
+        "changedBy": "seed",
+        "changedAt": "2026-03-31T00:00:00.000Z"
+      }
+    ],
+    "adminNotes": [
+      {
+        "note": "Payment retry pending.",
+        "addedBy": "admin",
+        "addedAt": "2026-03-31T00:00:00.000Z"
+      }
+    ],
+    "customerSummary": {
+      "totalOrders": 1,
+      "totalSpent": 6990
+    },
+    "invoiceNumber": "INV-20260331-0003",
+    "createdAt": "2026-03-31T00:00:00.000Z",
+    "updatedAt": "2026-03-31T00:00:00.000Z"
+  },
+  {
+    "orderId": "ORD-000004",
+    "customerName": "Sarah Davis",
+    "customerEmail": "sarah@example.com",
+    "customerPhone": "+14155550104",
+    "shippingAddress": "9 Queen St, Toronto, ON M5H 2N2",
+    "items": [
+      {
+        "productId": "66f000000000000000000007",
+        "productName": "Gray Sweatpants",
+        "image": "https://via.placeholder.com/300?text=Sweatpants",
+        "quantity": 2,
+        "size": "M",
+        "color": "Gray",
+        "price": 3490
+      }
+    ],
+    "totalAmount": 6980,
+    "paymentMethod": "COD",
+    "paymentStatus": "COD",
+    "orderStatus": "Out for Delivery",
+    "expectedDeliveryDate": "2026-03-30T00:00:00.000Z",
+    "deliveredDate": null,
+    "isDelayed": true,
+    "delayDays": 3,
+    "priorityTags": ["High Value", "COD", "Delayed"],
+    "orderHealthScore": "Attention Needed",
+    "statusHistory": [
+      {
+        "oldStatus": "None",
+        "newStatus": "Out for Delivery",
+        "changedBy": "seed",
+        "changedAt": "2026-03-28T00:00:00.000Z"
+      }
+    ],
+    "adminNotes": [
+      {
+        "note": "Follow up with delivery partner.",
+        "addedBy": "admin",
+        "addedAt": "2026-03-30T00:00:00.000Z"
+      }
+    ],
+    "customerSummary": {
+      "totalOrders": 1,
+      "totalSpent": 6980
+    },
+    "invoiceNumber": "INV-20260328-0004",
+    "createdAt": "2026-03-28T00:00:00.000Z",
+    "updatedAt": "2026-03-30T00:00:00.000Z"
+  }
+]

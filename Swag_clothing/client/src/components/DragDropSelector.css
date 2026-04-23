@@ -1,0 +1,368 @@
+/* components/DragDropSelector.css */
+/* Drag-and-Drop Selection UI Styles */
+
+.drag-drop-selector {
+  margin-bottom: 24px;
+}
+
+.dropdown-selector {
+  margin-bottom: 8px;
+}
+
+.dropdown-toggle {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  border: 1.5px solid #d0d9e8;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dropdown-toggle:hover,
+.dropdown-toggle.open {
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.14);
+}
+
+.dropdown-caret {
+  color: #64748b;
+  font-size: 11px;
+}
+
+.dropdown-menu {
+  margin-top: 8px;
+  border: 1.5px solid #d0d9e8;
+  border-radius: 10px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.dropdown-title {
+  padding: 10px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #475569;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dropdown-options {
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.dropdown-option {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  cursor: pointer;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 500;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.dropdown-option:last-child {
+  border-bottom: none;
+}
+
+.dropdown-option:hover {
+  background: #f8faff;
+}
+
+.dropdown-option.selected {
+  background: #eaf0ff;
+  color: #1e3a8a;
+}
+
+.selector-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a5568;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.selector-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.selector-container.single-column {
+  grid-template-columns: 1fr;
+}
+
+/* ─── Available Items Section ─── */
+.available-items {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1.5px solid #e2e8f0;
+}
+
+.available-items h5 {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2d3748;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.available-item {
+  padding: 10px 12px;
+  background: white;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4a5568;
+  transition: all 0.2s;
+  user-select: none;
+}
+
+.available-item:hover {
+  background: #eef2ff;
+  border-color: #667eea;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+}
+
+
+
+.available-item.selected {
+  background: #d4e4ff;
+  border-color: #667eea;
+  color: #667eea;
+  opacity: 0.6;
+}
+
+/* Custom scrollbar for items list */
+.items-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.items-list::-webkit-scrollbar-track {
+  background: #f0f4ff;
+  border-radius: 10px;
+}
+
+.items-list::-webkit-scrollbar-thumb {
+  background: #cbd5e0;
+  border-radius: 10px;
+}
+
+.items-list::-webkit-scrollbar-thumb:hover {
+  background: #a0aec0;
+}
+
+/* ─── Selected Items Section ─── */
+.selected-items-section {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 16px;
+  border: 1.5px solid #e2e8f0;
+}
+
+.selected-items-section h5 {
+  margin: 0 0 12px 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2d3748;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.drop-zone {
+  min-height: 120px;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+  border: 2px dashed #cbd5e0;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.drop-zone:hover {
+  border-color: #667eea;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+}
+
+.drop-zone.drag-over {
+  border-color: #667eea;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.15) 0%, rgba(118, 75, 162, 0.15) 100%);
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.drop-hint {
+  margin: 0;
+  color: #a0aec0;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.selected-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+/* ─── Draggable Item ─── */
+.draggable-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  background: white;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2d3748;
+  transition: all 0.2s;
+  cursor: move;
+  touch-action: none;
+}
+
+.draggable-item:hover {
+  border-color: #667eea;
+  background: #eef2ff;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.1);
+}
+
+.draggable-item.dragging {
+  opacity: 0.5;
+  transform: scale(0.95);
+}
+
+.grip-icon {
+  display: flex;
+  align-items: center;
+  cursor: grab;
+  color: #cbd5e0;
+  flex-shrink: 0;
+}
+
+.grip-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.item-label {
+  flex: 1;
+  color: #4a5568;
+  word-break: break-word;
+}
+
+.remove-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: #fff5f5;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #e53e3e;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.remove-btn:hover {
+  background: #e53e3e;
+  color: white;
+}
+
+.remove-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+/* ─── Responsive Design ─── */
+@media (max-width: 1024px) {
+  .selector-container {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .available-items,
+  .selected-items-section {
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .drag-drop-selector {
+    margin-bottom: 16px;
+  }
+
+  .selector-container {
+    gap: 12px;
+  }
+
+  .available-items,
+  .selected-items-section {
+    padding: 12px;
+  }
+
+  .available-items h5,
+  .selected-items-section h5 {
+    font-size: 12px;
+  }
+
+  .available-item,
+  .draggable-item {
+    padding: 8px 10px;
+    font-size: 13px;
+  }
+
+  .drop-zone {
+    min-height: 100px;
+    padding: 12px;
+  }
+}
+
+/* ─── Accessibility ─── */
+.draggable-item:focus-visible,
+.available-item:focus-visible {
+  outline: 2px solid #667eea;
+  outline-offset: 2px;
+}
+
+.remove-btn:focus-visible {
+  outline: 2px solid #e53e3e;
+  outline-offset: 2px;
+}
+
+/* Drag overlay for better UX during drag */
+.drag-overlay {
+  background: white;
+  border: 1.5px solid #667eea;
+  border-radius: 8px;
+  padding: 8px 12px;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+  z-index: 1000;
+}

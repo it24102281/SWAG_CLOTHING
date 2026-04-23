@@ -1,0 +1,490 @@
+/* OrdersSection.css - Orders management section */
+
+.orders-section {
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  margin: 16px;
+}
+
+.orders-section img {
+  max-width: 100%;
+  display: block;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.section-header h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1d2b;
+  margin: 0;
+}
+
+.refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.2s;
+}
+
+.refresh-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Filters Bar */
+.filters-bar {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 250px;
+  padding: 12px 16px;
+  background: #f8f9fa;
+  border: 1px solid #eef2f7;
+  border-radius: 8px;
+  color: #718096;
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  color: #2d3748;
+  font-size: 14px;
+}
+
+.search-box input::placeholder {
+  color: #a0aec0;
+}
+
+.filter-select {
+  padding: 12px 16px;
+  background: #f8f9fa;
+  border: 1px solid #eef2f7;
+  border-radius: 8px;
+  color: #2d3748;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Orders Table */
+.orders-table {
+  overflow-x: auto;
+}
+
+.orders-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.orders-table thead {
+  background: #f8f9fa;
+  border-bottom: 2px solid #eef2f7;
+}
+
+.order-item-thumb {
+  width: 76px;
+  height: 76px;
+  min-width: 76px;
+  border-radius: 10px;
+  object-fit: cover;
+  object-position: center;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.order-item-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.order-item-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.orders-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #718096;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.orders-table td {
+  padding: 16px;
+  border-bottom: 1px solid #eef2f7;
+  color: #2d3748;
+}
+
+.orders-table .order-id {
+  font-weight: 600;
+  color: #667eea;
+  font-family: 'Courier New', monospace;
+}
+
+.orders-table .amount {
+  font-weight: 700;
+  color: #43e97b;
+}
+
+.orders-table .status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+  letter-spacing: 0.2px;
+  border: 1px solid transparent;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+}
+
+.orders-table .status.completed {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.orders-table .status.pending {
+  background: linear-gradient(135deg, #fff7d6 0%, #ffe8a3 100%);
+  color: #7a5600;
+  border-color: #ffd86b;
+}
+
+.orders-table .status.cancelled {
+  background: linear-gradient(135deg, #ffe1e6 0%, #ffc9d2 100%);
+  color: #8a1f34;
+  border-color: #ffadbb;
+}
+
+.orders-table .status.processing {
+  background: linear-gradient(135deg, #d9ecff 0%, #bcdfff 100%);
+  color: #114b8f;
+  border-color: #8fc7ff;
+}
+
+.orders-table .status.shipped {
+  background: linear-gradient(135deg, #def7ef 0%, #c2f0de 100%);
+  color: #0f6947;
+  border-color: #98e4c6;
+}
+
+.orders-table .status.delivered {
+  background: linear-gradient(135deg, #d7ffec 0%, #b8f7d6 100%);
+  color: #0f6b3f;
+  border-color: #7de3b2;
+}
+
+.orders-table .status svg {
+  font-size: 14px;
+}
+
+.status-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 130px;
+}
+
+.status-update-select {
+  border: 1px solid #d7def0;
+  background: #f8faff;
+  border-radius: 10px;
+  padding: 7px 10px;
+  font-size: 12px;
+  color: #1f2a44;
+  font-weight: 600;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.status-update-select:focus {
+  border-color: #7f9cf5;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.2);
+}
+
+.status-update-select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.view-btn {
+  padding: 6px 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.2s;
+}
+
+.view-btn:hover {
+  background: #764ba2;
+}
+
+/* Empty State */
+.empty-state {
+  padding: 40px;
+  text-align: center;
+  color: #a0aec0;
+  font-size: 16px;
+}
+
+.loading {
+  padding: 40px;
+  text-align: center;
+  color: #718096;
+  font-size: 16px;
+}
+
+.order-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 18, 30, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+  padding: 16px;
+}
+
+.order-modal {
+  width: min(760px, 100%);
+  max-height: 85vh;
+  overflow: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.order-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.order-modal-header h3 {
+  margin: 0;
+}
+
+.order-modal-close {
+  border: none;
+  background: #edf2f7;
+  color: #2d3748;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.order-modal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+  font-size: 14px;
+}
+
+.order-items-list h4 {
+  margin: 0 0 10px;
+}
+
+.order-item-row {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 1px solid #edf2f7;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .orders-section {
+    padding: 16px;
+    margin: 8px;
+  }
+
+  .filters-bar {
+    flex-direction: column;
+  }
+
+  .search-box {
+    min-width: auto;
+  }
+
+  .orders-table table {
+    font-size: 12px;
+  }
+
+  .orders-table th,
+  .orders-table td {
+    padding: 8px 12px;
+  }
+
+  .order-modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .order-item-thumb {
+    width: 70px;
+    height: 70px;
+    min-width: 70px;
+  }
+}
+
+/* Final Admin Theme Overrides */
+.orders-section {
+  background: transparent;
+  margin: 0;
+  padding: 0;
+}
+
+.section-header h2,
+.orders-table .order-id,
+.order-modal-header h3 {
+  color: #0b1f3a;
+}
+
+.refresh-btn,
+.view-btn {
+  background: linear-gradient(135deg, #0b1f3a 0%, #12345f 100%);
+  border: 1px solid #12345f;
+  box-shadow: 0 12px 24px rgba(11, 31, 58, 0.18);
+}
+
+.filters-bar {
+  gap: 12px;
+}
+
+.search-box,
+.filter-select,
+.status-update-select {
+  background: #f8fbff;
+  border: 1px solid #d9e4f2;
+  color: #173056;
+}
+
+.search-box input {
+  color: #173056;
+}
+
+.search-box input::placeholder {
+  color: #7a8ea8;
+}
+
+.status-update-select:focus {
+  border-color: #12345f;
+  box-shadow: 0 0 0 3px rgba(18, 52, 95, 0.14);
+}
+
+.orders-table table,
+.order-modal {
+  background: #ffffff;
+  border: 1px solid #d9e4f2;
+  border-radius: 16px;
+  box-shadow: 0 14px 30px rgba(11, 31, 58, 0.08);
+}
+
+.orders-table thead {
+  background: #f6f9ff;
+  border-bottom: 1px solid #d9e4f2;
+}
+
+.orders-table th,
+.orders-table td,
+.order-modal-grid,
+.loading,
+.empty-state {
+  color: #5d6f86;
+}
+
+.orders-table td {
+  border-bottom: 1px solid #e8eef8;
+  color: #173056;
+}
+
+.orders-table .amount {
+  color: #2e7d32;
+}
+
+.order-item-thumb {
+  border: 1px solid #d9e4f2;
+  background: #f8fbff;
+}
+
+.orders-table .status.pending {
+  background: rgba(255, 193, 7, 0.2);
+  color: #7a5a00;
+  border-color: rgba(255, 193, 7, 0.45);
+}
+
+.orders-table .status.processing {
+  background: rgba(18, 52, 95, 0.16);
+  color: #0b1f3a;
+  border-color: rgba(18, 52, 95, 0.35);
+}
+
+.orders-table .status.shipped,
+.orders-table .status.completed,
+.orders-table .status.delivered {
+  background: rgba(76, 175, 80, 0.16);
+  color: #2e7d32;
+  border-color: rgba(76, 175, 80, 0.32);
+}
+
+.orders-table .status.cancelled {
+  background: rgba(220, 53, 69, 0.16);
+  color: #9b1c2c;
+  border-color: rgba(220, 53, 69, 0.34);
+}
+
+.order-modal-backdrop {
+  background: rgba(8, 22, 44, 0.65);
+}
+
+.order-modal-close {
+  background: #f4f8ff;
+  color: #173056;
+  border: 1px solid #d9e4f2;
+}

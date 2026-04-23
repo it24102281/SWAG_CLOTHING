@@ -1,0 +1,647 @@
+/* ============================================================
+   Home.css — Premium Luxury Fashion Storefront
+   SWAG Brand: #0B1F3A (navy) | #FDDA0D (yellow) | #fff (white)
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* ── Page entry animation ── */
+.home-page {
+  background: #ffffff;
+  font-family: 'Inter', 'Poppins', sans-serif;
+  overflow-x: hidden;
+  animation: homeFadeIn 0.9s ease-out;
+}
+
+@keyframes homeFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── Scroll-reveal animation base states ── */
+.fade-up,
+.slide-in-left,
+.slide-in-right {
+  opacity: 0;
+}
+
+.fade-up {
+  transform: translateY(28px);
+}
+
+.slide-in-left {
+  transform: translateX(-56px);
+}
+
+.slide-in-right {
+  transform: translateX(56px);
+}
+
+.fade-up.in-view {
+  animation: fadeUp 0.75s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.slide-in-left.in-view {
+  animation: slideLeft 0.75s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+@keyframes slideLeft {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.slide-in-right.in-view {
+  animation: slideRight 0.75s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+}
+
+@keyframes slideRight {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ──────────────────────────────────────────
+   STATS / HIGHLIGHTS SECTION  (#sec)
+   ────────────────────────────────────────── */
+#sec {
+  padding: 5rem 1.5rem;
+  background: #ffffff;
+  text-align: center;
+}
+
+#sec h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0B1F3A;
+  margin-bottom: 3rem;
+  letter-spacing: -0.4px;
+  position: relative;
+  display: inline-block;
+}
+
+#sec h2::after {
+  content: '';
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: #FDDA0D;
+  border-radius: 2px;
+  margin: 10px auto 0;
+}
+
+#sec ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.8rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+#sec ul li {
+  background: #ffffff;
+  border: 1px solid #f0f0f0;
+  border-radius: 20px;
+  padding: 2.4rem 2rem;
+  width: 240px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+#sec ul li:hover {
+  box-shadow: 0 16px 40px rgba(11, 31, 58, 0.12);
+  transform: translateY(-6px);
+  border-color: #FDDA0D;
+}
+
+#sec ul li span {
+  font-size: 2.4em;
+  display: block;
+  color: #cccccc;
+  transition: color 0.3s ease;
+  margin-bottom: 0.5rem;
+}
+
+#sec ul li:hover span {
+  color: #0B1F3A;
+}
+
+#sec ul li h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #333333;
+  margin: 8px 0 4px;
+  letter-spacing: 0.2px;
+  transition: color 0.3s ease;
+}
+
+#sec ul li h3::after {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 2px;
+  background: #e0e0e0;
+  margin: 8px auto 0;
+  border-radius: 2px;
+  transition: width 0.3s ease, background 0.3s ease;
+}
+
+#sec ul li:hover h3 {
+  color: #0B1F3A;
+}
+
+#sec ul li:hover h3::after {
+  width: 48px;
+  background: #FDDA0D;
+}
+
+#sec ul li p {
+  color: #999999;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 6px;
+  transition: color 0.3s ease;
+}
+
+#sec ul li:hover p {
+  color: #555555;
+}
+
+/* ──────────────────────────────────────────
+   PREMIUM FASHION HERO BANNER SECTION
+   ────────────────────────────────────────── */
+.hero-banner {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+}
+
+.hero-banner-container {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.hero-banner-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
+  animation: zoomIn 0.8s ease-out;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.hero-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(11, 31, 58, 0.6) 0%, rgba(11, 31, 58, 0.3) 40%, rgba(0, 0, 0, 0) 100%);
+  z-index: 1;
+}
+
+.hero-banner-content {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+  padding: 0 4rem;
+  max-width: 550px;
+  color: #ffffff;
+  animation: slideUp 0.8s cubic-bezier(0.22, 0.61, 0.36, 1) 0.2s backwards;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-banner-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1.1;
+  margin: 0 0 16px 0;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: #ffffff;
+  text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.hero-banner-subtitle {
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin: 0 0 32px 0;
+  color: rgba(255, 255, 255, 0.95);
+  letter-spacing: 0.3px;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero-banner-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #FDDA0D 0%, #FFF200 100%);
+  color: #0B1F3A;
+  padding: 16px 48px;
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.22, 0.61, 0.36, 1);
+  box-shadow: 0 10px 30px rgba(253, 218, 13, 0.4);
+  font-family: 'Inter', 'Poppins', sans-serif;
+}
+
+.hero-banner-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(253, 218, 13, 0.5);
+  background: linear-gradient(135deg, #FFF200 0%, #FFFF00 100%);
+}
+
+.hero-banner-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 8px 20px rgba(253, 218, 13, 0.3);
+}
+
+/* ──────────────────────────────────────────
+   HERO BANNER RESPONSIVE DESIGN
+   ────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .hero-banner-container {
+    height: 500px;
+  }
+
+  .hero-banner-title {
+    font-size: 2.8rem;
+  }
+
+  .hero-banner-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .hero-banner-content {
+    padding: 0 3rem;
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-banner-container {
+    height: 420px;
+  }
+
+  .hero-banner-overlay {
+    background: linear-gradient(90deg, rgba(11, 31, 58, 0.7) 0%, rgba(11, 31, 58, 0.4) 50%, rgba(0, 0, 0, 0) 100%);
+  }
+
+  .hero-banner-title {
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+  }
+
+  .hero-banner-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 24px;
+  }
+
+  .hero-banner-content {
+    padding: 0 2rem;
+    max-width: 350px;
+  }
+
+  .hero-banner-btn {
+    padding: 14px 36px;
+    font-size: 0.85rem;
+    letter-spacing: 1.2px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-banner-container {
+    height: 350px;
+  }
+
+  .hero-banner-overlay {
+    background: linear-gradient(90deg, rgba(11, 31, 58, 0.8) 0%, rgba(11, 31, 58, 0.5) 60%, rgba(0, 0, 0, 0) 100%);
+  }
+
+  .hero-banner-title {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+  }
+
+  .hero-banner-subtitle {
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+  }
+
+  .hero-banner-content {
+    padding: 0 1.5rem;
+    max-width: 100%;
+  }
+
+  .hero-banner-btn {
+    padding: 12px 28px;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+  }
+}
+
+/* ──────────────────────────────────────────
+   HERO OFFERS SECTION
+   ────────────────────────────────────────── */
+.hero-offers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+  max-width: 1200px;
+  background: #ffffff;
+}
+
+.offer-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  flex: 1 1 320px;
+  max-width: 520px;
+  background: #ffffff;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.offer-card:hover {
+  box-shadow: 0 20px 50px rgba(11, 31, 58, 0.12);
+  transform: translateY(-5px);
+}
+
+.offer-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.offer-card:hover img {
+  transform: scale(1.05);
+}
+
+.offer-label {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: #dc2626;
+  color: #ffffff;
+  padding: 7px 14px;
+  font-size: 0.85rem;
+  font-weight: 800;
+  border-radius: 8px;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(220, 38, 38, 0.35);
+  z-index: 2;
+}
+
+.offer-desc {
+  padding: 1.4rem 1.5rem 1.8rem;
+  text-align: center;
+  width: 100%;
+}
+
+.offer-desc p {
+  font-size: 0.95rem;
+  color: #555555;
+  margin-bottom: 1.2rem;
+  line-height: 1.6;
+}
+
+/* "Get it in Collections" button */
+.get-collections-btn {
+  background: #0B1F3A;
+  color: #ffffff;
+  border: none;
+  padding: 11px 26px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  font-size: 0.85rem;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+  box-shadow: 0 4px 14px rgba(11, 31, 58, 0.2);
+}
+
+.get-collections-btn:hover {
+  background: #FDDA0D;
+  color: #0B1F3A;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(253, 218, 13, 0.38);
+}
+
+.get-collections-btn:active {
+  background: #dc2626;
+  color: #ffffff;
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Scroll animations for offer section */
+.offer-desc.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.offer-desc.fade-up.in-view {
+  animation: fadeUp 0.75s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+  animation-delay: 0.2s;
+}
+
+.get-collections-btn.fade-up.in-view {
+  animation: fadeUp 0.75s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+  animation-delay: 0.38s;
+}
+
+/* ──────────────────────────────────────────
+   STORE HERO BANNER
+   ────────────────────────────────────────── */
+.store-hero {
+  background: url('../../public/offers/store-bg.webp') center / cover no-repeat;
+  color: #ffffff;
+  text-align: center;
+  padding: 7rem 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Dark overlay */
+.store-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg,
+      rgba(11, 31, 58, 0.72) 0%,
+      rgba(11, 31, 58, 0.50) 100%);
+}
+
+.store-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+.store-hero-content h2 {
+  font-size: 2.6rem;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  margin-bottom: 1rem;
+  line-height: 1.15;
+}
+
+.store-hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.65;
+}
+
+/* About Us button */
+.about-btn {
+  background: #FDDA0D;
+  color: #0B1F3A;
+  border: none;
+  padding: 14px 34px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.25s ease, color 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+  box-shadow: 0 6px 22px rgba(253, 218, 13, 0.4);
+}
+
+.about-btn:hover {
+  background: #ffffff;
+  color: #0B1F3A;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(255, 255, 255, 0.25);
+}
+
+.about-btn:active {
+  background: #dc2626;
+  color: #ffffff;
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* ──────────────────────────────────────────
+   RESPONSIVE
+   ────────────────────────────────────────── */
+@media (max-width: 768px) {
+  #sec {
+    padding: 3.5rem 1rem;
+  }
+
+  #sec ul li {
+    width: 200px;
+    padding: 1.8rem 1.2rem;
+  }
+
+  #sec h2 {
+    font-size: 1.6rem;
+  }
+
+  .hero-offers {
+    padding: 3rem 1rem;
+    gap: 1.5rem;
+  }
+
+  .offer-card img {
+    height: 220px;
+  }
+
+  .store-hero {
+    padding: 5rem 1rem;
+  }
+
+  .store-hero-content h2 {
+    font-size: 1.9rem;
+  }
+
+  .store-hero-content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  #sec ul li {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  .offer-card {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .offer-card img {
+    height: 200px;
+  }
+
+  .store-hero-content h2 {
+    font-size: 1.5rem;
+  }
+}

@@ -1,0 +1,285 @@
+/* QR Code Modal Styles */
+
+.qr-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  backdrop-filter: blur(4px);
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.qr-modal {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Header */
+.qr-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid #e2e8f0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.qr-modal-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.qr-modal-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.qr-modal-close:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Content */
+.qr-modal-content {
+  padding: 24px;
+}
+
+.qr-code-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+  border: 2px solid #e2e8f0;
+  margin-bottom: 20px;
+}
+
+.qr-code-container canvas {
+  display: block;
+}
+
+/* Product Info */
+.qr-product-info {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.qr-info-label {
+  margin: 0 0 6px 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.qr-info-value {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+/* Info Section */
+.qr-info-section {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.qr-url-display {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  word-break: break-all;
+}
+
+.qr-url-display code {
+  font-size: 12px;
+  font-family: "Courier New", monospace;
+  color: #0f172a;
+  flex: 1;
+}
+
+.qr-copy-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+  flex-shrink: 0;
+}
+
+.qr-copy-btn:hover {
+  background-color: #e2e8f0;
+}
+
+/* Instructions */
+.qr-instructions {
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.qr-instructions h4 {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0c4a6e;
+}
+
+.qr-instructions ol {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13px;
+  color: #0c4a6e;
+  line-height: 1.8;
+}
+
+.qr-instructions li {
+  margin-bottom: 8px;
+}
+
+.qr-instructions code {
+  background: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+}
+
+.qr-instructions strong {
+  font-weight: 600;
+  color: #075985;
+}
+
+/* Footer */
+.qr-modal-footer {
+  display: flex;
+  gap: 12px;
+  padding: 20px 24px;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.qr-btn-primary,
+.qr-btn-secondary {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.qr-btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.qr-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.qr-btn-secondary {
+  background: #e2e8f0;
+  color: #333;
+}
+
+.qr-btn-secondary:hover {
+  background: #cbd5e1;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .qr-modal {
+    max-width: 90%;
+  }
+
+  .qr-modal-header {
+    padding: 16px;
+  }
+
+  .qr-modal-header h3 {
+    font-size: 16px;
+  }
+
+  .qr-modal-content {
+    padding: 16px;
+  }
+
+  .qr-code-container {
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+
+  .qr-instructions ol {
+    font-size: 12px;
+  }
+
+  .qr-modal-footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .qr-btn-primary,
+  .qr-btn-secondary {
+    width: 100%;
+  }
+}
